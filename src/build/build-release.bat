@@ -1,2 +1,2 @@
-cmake .. -GNinja -DCMAKE_BUILD_TYPE=RelWithDebInfo
-cmake --build .
+@echo off
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0..\..\win-zone-probe.ps1"
